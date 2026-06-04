@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'Outrolado';
+  src: url('https://cdn.jsdelivr.net/gh/victorblino/cdn-fonts-overlay-jsdelivr@main/fonts/OUTROLADO-REGULAR.TTF')
+       format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'Outrolado', sans-serif;
+}
