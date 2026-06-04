@@ -1,7 +1,7 @@
 @font-face {
   font-family: 'Outrolado';
-  src: url('https://cdn.jsdelivr.net/gh/victorblino/cdn-fonts-overlay-jsdelivr@main/fonts/OUTROLADO-REGULAR.TTF')
-       format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/victorblino/cdn-fonts-overlay-jsdelivr@main/fonts/OUTROLADO-REGULAR.woff2')
+       format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
